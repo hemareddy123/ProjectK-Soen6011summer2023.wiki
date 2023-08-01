@@ -10,6 +10,7 @@ GitHub Actions is an automated workflow service provided by GitHub that helps st
 Continuous Integration (CI):
 - Whenever new code changes are pushed to the main branch, the CI pipeline will start automatically.
 - GitHub Actions will fetch the latest code from the repository and set up the necessary testing environment.
+- The pipeline will install frontend and backend dependencies, ensuring that all the necessary libraries and packages are available for testing.
 - Frontend and backend dependencies will be installed, ensuring all required libraries and packages are available for testing.
 - Frontend tests (e.g., JavaScript tests) will run to validate the user interface and frontend functionality.
 - Backend tests will be executed to ensure the server-side logic, APIs, and database interactions are functioning correctly.
