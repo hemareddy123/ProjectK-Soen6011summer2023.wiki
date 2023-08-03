@@ -12,7 +12,7 @@
 - Tanay Srivastava (40234148)
 - Revanth Velagandula (40229629) 
 
-The meeting was called to start at 6.30 pm, July 14, 2023.
+The meeting was called to start at 5.15 pm, August 03, 2023.
 
 ## Meeting Agenda
 
