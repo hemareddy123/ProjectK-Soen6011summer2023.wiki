@@ -1,4 +1,4 @@
-# Meeting Minutes Sprint 2 Meeting 1
+# Meeting Minutes Sprint 4 Meeting 1
 
 ## ProjectK-Soen6011summer2023
 **Date:** August 3, 2023  
