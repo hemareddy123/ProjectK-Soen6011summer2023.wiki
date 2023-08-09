@@ -22,8 +22,7 @@ The meeting was called to start at 6 pm, August 5, 2023.
 
 ## Discussion Points
 
-### Demonstration of CI/CD Pipeline by Revant
-**General Progress:**  
+### General Progress: 
 Almost all core features are completed as far as implementation is concerned. Some minor bugs are left which will be rectified before the final demo.
 
 **Decision Made:**  
