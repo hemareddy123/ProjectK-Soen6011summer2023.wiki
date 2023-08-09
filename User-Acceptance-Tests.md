@@ -1,7 +1,7 @@
 
 ## User Acceptance Tests
 
-## User Story: As a user, I should be able to create an account in case I already do not have one.
+## User Story: As a user, I should be able to create an account in case I already do not have one so that I can use the platform and apply for jobs.
 
 **Test Steps:**
 1. Go to the website login page
@@ -15,7 +15,7 @@
 **Actual Result:**
 - The user was able to create an account and get notified about it successfully
 
-## User Story: As a user having an account, I want to securely log in using my user ID and password.
+## User Story: As a user having an account, I want to securely log in using my user ID and password so that I can view my dashboard and avail all the functionalities provided by the platform.
 
 **Test Steps:**
 1. Go to the website login page
@@ -28,7 +28,7 @@
 **Actual Result:**
 - The user was taken to the profile creation page and then the user dashboard.
 
-## User Story: As an employer, I want to view a dashboard upon login
+## User Story: As an employer, I want to view a dashboard upon login, so that I can view the jobs and access functionalities with ease
 
 **Test Steps:**
 1. Go to the website login page
@@ -40,7 +40,7 @@
 **Actual Result:**
 - The employer was successfully taken to the dashboard.
 
-## User Story: As an employer I want to Add job, specifying its details and then finally posting it on the platform
+## User Story: As an employer I want to Add job, specifying its details and then finally posting it on the platform so that students can view and apply for jobs as per their requirements
 
 **Test Steps:**
 1. Log in using the appropriate employer credential
@@ -54,7 +54,7 @@
 **Actual Result:**
 - The employer was able to (1) successfully post a job upon adding all required information in the field. (2) was shown an error in case of missing fields in the form
 
-## User Story: As an employer, I want to view the list of job seekers/students
+## User Story: As an employer, I want to view the list of job seekers/students so that I can assess candidates.
 
 **Test Steps:**
 1. From the dashboard, click on ‘applied candidates’
@@ -65,7 +65,7 @@
 **Actual Result:**
 - The employer was able to successfully view all the applied candidates.
 
-## User Story: As an employer, I want to select students for interviews who have applied for a particular job
+## User Story: As an employer, I want to select students for interviews who have applied for a particular job so that I can shortlist promising candidates and assess them in interviews
 
 **Test Steps:**
 1. From the dashboard, click on the ‘applied candidates’ button to view all the candidates who applied for posted jobs
@@ -78,7 +78,7 @@
 **Actual Result:**
 - The employer was able to select candidates for an interview and put them in the shortlist candidate section
 
-## User Story: As an employer, I want to view all the jobs that I have posted
+## User Story: As an employer, I want to view all the jobs that I have posted so that I can keep track of job postings and manage them efficiently.
 
 **Test Steps:**
 1. After adding jobs successfully, go back to the dashboard homepage
@@ -91,7 +91,7 @@
 **Actual Result:**
 - The employer was able to view all posted jobs successfully on the dashboard homepage directly.
 
-## User Story: As a student, I want to securely log on to the career service platform, create a profile, and upload a resume.
+## User Story: As a student, I want to securely log on to the career service platform, create a profile, and upload a resume so that recruiters can view my profile and get appropriate information about me.
 
 **Test Steps:**
 1. Go to the website login page
@@ -120,7 +120,7 @@
 **Actual Result:**
 - The student user is successfully shown a dashboard with all required functionalities available on the left side of the dashboard in a menu
 
-## User Story: As a student, I should be able to search for jobs in order to view and assess my options
+## User Story: As a student, I should be able to search for jobs so that I can view and assess my options
 
 **Test Steps:**
 1. Go to the website login page
@@ -134,7 +134,7 @@
 **Actual Result:**
 - The student user is successfully shown a dashboard with all job posting cards directly accessible from the dashboard
 
-## User Story: As a student, I should be able to apply for jobs so that I can fulfill my need of applying to multiple jobs
+## User Story: As a student, I should be able to apply for jobs so that I can fulfil my need of applying to multiple jobs
 
 **Test Steps:**
 1. Log on to the website using student credentials
