@@ -4,6 +4,7 @@
 **Date:** August 3, 2023  
 **Duration:** 35 minutes  
 **Meeting Mode:** Online (Google-Meet)
+
 **Members:**
 - Praful Peethambaran Nair (40226483)
 - Hema Reddy (40236911) 
